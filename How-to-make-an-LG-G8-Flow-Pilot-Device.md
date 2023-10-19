@@ -32,7 +32,8 @@
 # Disclaimer
 
 You will likely need to do lots of tweaking and planning ahead, as this is very involved and lots of things can go wrong. There is no guarantee this will work for you and things could be dangerous, like removing the battery or relying on this device to drive your car. You are taking this risk, just as I took the risk myself. This fork is designed for the LG G8, but also for my Kona EV 2019 without "smart" cruise control, so you may need to make some modifications for it to work with your car (especially if it is a Hyundai with "smart" cruise control).
-Additional Tips
+
+## Additional Tips:
 
 1. You will want your LG G8 to boot right into Flow Pilot when it turns on, which you can have it "reboot" when the "charger" is connect into Lineage (and flow Pilot can be set as your default "Home"). I found this to work for me: https://android.stackexchange.com/a/221384 (specifically creating an rc file with "on charger" then "setprop sys.powerctl reboot,leaving-off-mode-charging" parameters as shown). If you want to cut boot time further, a simple rubber band that holds down the power button works!
 
