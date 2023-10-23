@@ -37,6 +37,8 @@ You will likely need to do lots of tweaking and planning ahead, as this is very 
 
 1. You will want your LG G8 to boot right into Flow Pilot when it turns on, which you can have it "reboot" when the "charger" is connect into Lineage (and flow Pilot can be set as your default "Home"). I found this to work for me: https://android.stackexchange.com/a/221384 (specifically creating an rc file with "on charger" then "setprop sys.powerctl reboot,leaving-off-mode-charging" parameters as shown). If you want to cut boot time further, a simple rubber band that holds down the power button works!
 
+1. You can disable the boot animation for a little quicker boot: https://xdaforums.com/t/possibly-faster-boot-disable-boot-animation.2116754/
+
 1. Using ScreenCam app (https://f-droid.org/en/packages/com.orpheusdroid.screenrecorder/) to record on-screen videos helps debug model output like lanelines. I also installed the Tile Shorcuts: Quick Settings app to make application launchers in the notification bar, so I could launch things like ScreenCam and droidVNC (https://f-droid.org/en/packages/net.christianbeier.droidvnc_ng/) to manage the device remotely.
 
 1. I recommend configuring your device to open up adb access via TCP/IP on boot like this: https://forum.xda-developers.com/t/how-to-make-adb-listen-to-tcpip-5555-after-reboot.1825359/#post-30031611 It will let you push APKs and get logcats easily from your Flow Pilot device using ADB remotely.
