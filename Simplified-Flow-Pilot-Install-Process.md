@@ -48,20 +48,18 @@
 
 15. You need to enable the allow-external-apps property for termux. Edit the /data/data/com.termux/files/home/.termux/termux.properties file and uncomment out the "allow-external-apps = true" line. I found this easiest to do with "nano" either via an "adb shell" or within termux.
 
-16. If you've got an LG G8 with a 2019 Kona EV, you are probably all set! Chances are, this is not your phone or car, so you will need to do some tinkering for your phone and car. Starting the Flow Pilot app will likely crash right now because it is looking for LG G8 camera properties. You can specify your camera information that the Flow Pilot app will load on start: 
+16. If you've got an LG G8 with a 2019 Kona EV, you are probably all set! Chances are, this is not your phone or car, so you will need to do some tinkering for your phone and car. Starting the Flow Pilot app will likely crash right now because it is looking for LG G8 camera properties. You can specify your camera information that the Flow Pilot app will load on start: https://github.com/phr00t/flowpilot/blob/master/android/src/main/java/ai.flow.android/AndroidLauncher.java#L55
 
-https://github.com/phr00t/flowpilot/blob/master/android/src/main/java/ai.flow.android/AndroidLauncher.java#L55
+* The files should be placed in your /sdcard/flowpilot/ folder and the "camerainfo.big.txt" is the only one you really need to do (as the big model works better than the medium one). The file should have 5 lines, as described in the linked file above. You may need to grab your camera's intrinsics from another Android app, perhaps this one: https://github.com/vyi/android-camera-calibration.
 
-The files should be placed in your /sdcard/flowpilot/ folder and the "camerainfo.big.txt" is the only one you really need to do (as the big model works better than the medium one). The file should have 5 lines, as described in the linked file above. You may need to grab your camera's intrinsics from another Android app, perhaps this one: https://github.com/vyi/android-camera-calibration.
-
-You can likely guess your camera intrinsics pretty nicely too. Try:<br>
+* You can likely guess your camera intrinsics pretty nicely too. Try this for your camerainfo.big.txt contents:<br>
 `1500`<br>
 `1500`<br>
 `960`<br>
 `540`<br>
 `1`<br>
 
-That last number might need to change depending on what wide camera ID your phone is. My LG G8 is 2. If you can't seem to get a wide camera ID working, you may need to enable wide camera access using step 6 from this guide: https://github.com/phr00t/flowpilot/wiki/How-to-make-an-LG-G8-Flow-Pilot-Device (then reboot).
+* That last number might need to change depending on what wide camera ID your phone is. My LG G8 is 2. If you can't seem to get a wide camera ID working, you may need to enable wide camera access using step 6 from this guide: https://github.com/phr00t/flowpilot/wiki/How-to-make-an-LG-G8-Flow-Pilot-Device (then reboot).
 
 17. For customizing code for your car... well, I only know how to get it working for my Hyundai WITHOUT "Smart Cruise Control". You will likely want to fork your own repository and overwrite my Hyundai code (if you have a Hyundai). Also note that you will need to send debug data from your carcontroller.py like this: https://github.com/phr00t/flowpilot/blob/master/selfdrive/car/hyundai/carcontroller.py#L368 (look for the sLogger.Send call). You don't need to send anything more than a single character, but this at least lets the Android app know carcontroller.py is running (otherwise you will get a System Unresponsive error on the Android app). This is how I quickly detect crashes or other problems while driving.
 
