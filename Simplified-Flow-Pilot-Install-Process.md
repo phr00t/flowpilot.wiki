@@ -8,7 +8,7 @@
 `chmod +x flowpilot-setup-env`<br>
 `./flowpilot-setup-env`
 
-4. Download the compressed tarball of my prebuilt fork Flow Pilot here: https://drive.google.com/file/d/1zXFlrE9Vf7twrzQUfllN81G8CqpmLqgH/view?usp=sharing
+4. Download the compressed tarball of my prebuilt Flow Pilot fork here: https://drive.google.com/file/d/1zXFlrE9Vf7twrzQUfllN81G8CqpmLqgH/view?usp=sharing
 
 5. Make a /data/data/com.termux/files/temp/ folder in termux and move that compressed tarball there.<br>
 `mkdir /data/data/com.termux/files/temp`<br>
