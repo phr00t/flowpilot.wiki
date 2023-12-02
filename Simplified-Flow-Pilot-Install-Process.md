@@ -45,7 +45,7 @@
 
 15. If you've got an LG G8 with a 2019 Kona EV, you are probably all set! Chances are, this is not your phone or car, so you will need to do some tinkering for your phone and car. Starting the Flow Pilot app will likely crash right now because it is looking for LG G8 camera properties. You can specify your camera information that the Flow Pilot app will load on start: https://github.com/phr00t/flowpilot/blob/master/android/src/main/java/ai.flow.android/AndroidLauncher.java#L55
 
-* The files should be placed in your /sdcard/flowpilot/ folder and the "camerainfo.big.txt" is the only one you really need to do (as the big model works better than the medium one). The file should have 5 lines, as described in the linked file above. You may need to grab your camera's intrinsics from another Android app, perhaps this one: https://github.com/vyi/android-camera-calibration.
+* The files should be placed in your /sdcard/flowpilot/ folder and the "camerainfo.big.txt" is the only one you really need to do (as the big model works better than the medium one). The file should have 5 lines, as described in the linked file above. You may need to grab your camera's intrinsics from another Android app, perhaps this one: https://github.com/vyi/android-camera-calibration (you want intrinsics for 1080p resolution).
 
 * You can likely guess your camera intrinsics pretty nicely too. Try this for your camerainfo.big.txt contents:<br>
 `1500`<br>
