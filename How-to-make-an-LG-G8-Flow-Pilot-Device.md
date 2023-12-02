@@ -8,7 +8,7 @@
 
 1. Install Lineage 20 on it and root it again: https://forum.xda-developers.com/t/rom-adnroid13-alphalm-unofficial-lineage-20-lg-g8-g820.4578915/ You can use TWRP to install it. Also install Magisk APK to root your Lineage.
 
-1. Follow the Flow Pilot installation wiki here: https://github.com/flowdriveai/flowpilot/wiki/Installation for Android. You can adjust which install script is used (e.g. use mine from my repo). I recommend you fork this repository and have it point to your own repository where you can make your own changes. You can use the official Flow Pilot too, but this fork has things specific for the LG G8 (like built-in intrinsics that work).
+1. Follow this simplified guide to get all of the software required for Flow Pilot installed: https://github.com/phr00t/flowpilot/wiki/Simplified-Flow-Pilot-Install-Process
 
 1. You will need to do the Camera "F3" hack so the Flow Pilot app can access the wide camera, first read this (but you won't use this method): https://github.com/flowdriveai/flowpilot/wiki/F3-(Experimental)#enable-access-to-wide-angle-cam-for-flowpilot-requires-root That method usually stops working after awhile! For a more permanent fix, add a setprop command to /system/etc/init/hw/init.rc "on boot" section to set the property and value desired in the link from this step.
 
