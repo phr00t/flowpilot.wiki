@@ -4,12 +4,9 @@
 
 2. Install this specific version of termux (v118): https://drive.google.com/file/d/1MPx2W95jsQqMRfqRnbKovzOR-PtOP_uC/view?usp=sharing
 
-3. Open up termux and upgrade and install some packages:<br>
-`pkg update`<br>
-`pkg upgrade`<br>
-`pkg install tsu`<br>
-`pkg install tmux`<br>
-`pkg install p7zip`<br>
+3. Download this script to run in termux: https://drive.google.com/file/d/1Mzju1AqBPOPWoxdsTgMqlBTQ5wxUbSYM/view?usp=sharing<br>
+`chmod +x flowpilot-setup-env`<br>
+`./flowpilot-setup-env`
 
 4. Download the compressed tarball of my prebuilt fork Flow Pilot here: https://drive.google.com/file/d/1zXFlrE9Vf7twrzQUfllN81G8CqpmLqgH/view?usp=sharing
 
@@ -46,9 +43,7 @@
 
 14. Grab and install the latest APK from my releases here: https://github.com/phr00t/flowpilot/releases/ This will serve as the front-end, while the script in the background is the backend.
 
-15. You need to enable the allow-external-apps property for termux. Edit the /data/data/com.termux/files/home/.termux/termux.properties file and uncomment out the "allow-external-apps = true" line. I found this easiest to do with "nano" either via an "adb shell" or within termux.
-
-16. If you've got an LG G8 with a 2019 Kona EV, you are probably all set! Chances are, this is not your phone or car, so you will need to do some tinkering for your phone and car. Starting the Flow Pilot app will likely crash right now because it is looking for LG G8 camera properties. You can specify your camera information that the Flow Pilot app will load on start: https://github.com/phr00t/flowpilot/blob/master/android/src/main/java/ai.flow.android/AndroidLauncher.java#L55
+15. If you've got an LG G8 with a 2019 Kona EV, you are probably all set! Chances are, this is not your phone or car, so you will need to do some tinkering for your phone and car. Starting the Flow Pilot app will likely crash right now because it is looking for LG G8 camera properties. You can specify your camera information that the Flow Pilot app will load on start: https://github.com/phr00t/flowpilot/blob/master/android/src/main/java/ai.flow.android/AndroidLauncher.java#L55
 
 * The files should be placed in your /sdcard/flowpilot/ folder and the "camerainfo.big.txt" is the only one you really need to do (as the big model works better than the medium one). The file should have 5 lines, as described in the linked file above. You may need to grab your camera's intrinsics from another Android app, perhaps this one: https://github.com/vyi/android-camera-calibration.
 
@@ -63,6 +58,8 @@
 
 * If you are still having trouble opening the Android app (like hanging), try running the Flow Pilot backend manually by opening up termux, running the ./l login script, then the ./g backend starting script. That should allow the Flow Pilot app to fire up. The Android app should be doing this automatically, but there is probably a step I'm missing here to make sure that happens (this is a WIP!).
 
-17. For customizing code for your car... well, I only know how to get it working for my Hyundai WITHOUT "Smart Cruise Control". You will likely want to fork your own repository and overwrite my Hyundai code (if you have a Hyundai). Also note that you will need to send debug data from your carcontroller.py like this: https://github.com/phr00t/flowpilot/blob/master/selfdrive/car/hyundai/carcontroller.py#L368 (look for the sLogger.Send call). You don't need to send anything more than a single character, but this at least lets the Android app know carcontroller.py is running (otherwise you will get a System Unresponsive error on the Android app). This is how I quickly detect crashes or other problems while driving.
+16. For customizing code for your car... well, I only know how to get it working for my Hyundai WITHOUT "Smart Cruise Control". You will likely want to fork your own repository and overwrite my Hyundai code (if you have a Hyundai). Also note that you will need to send debug data from your carcontroller.py like this: https://github.com/phr00t/flowpilot/blob/master/selfdrive/car/hyundai/carcontroller.py#L368 (look for the sLogger.Send call). You don't need to send anything more than a single character, but this at least lets the Android app know carcontroller.py is running (otherwise you will get a System Unresponsive error on the Android app). This is how I quickly detect crashes or other problems while driving.
+
+17. ???
 
 18. Profit!
