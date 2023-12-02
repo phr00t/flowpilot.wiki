@@ -54,7 +54,7 @@
 `540`<br>
 `1`<br>
 
-* That last number might need to change depending on what wide camera ID your phone is. My LG G8 is 2. If you can't seem to get a wide camera ID working, you may need to enable wide camera access using step 6 from this guide: https://github.com/phr00t/flowpilot/wiki/How-to-make-an-LG-G8-Flow-Pilot-Device (then reboot).
+* That last number might need to change depending on what wide camera ID your phone is. My LG G8 is 2. 0 is probably the default back camera, which is likely not the wide camera. If you can't seem to get a wide camera ID working, you may need to enable wide camera access using step 6 from this guide: https://github.com/phr00t/flowpilot/wiki/How-to-make-an-LG-G8-Flow-Pilot-Device (then reboot).
 
 * If you are still having trouble opening the Android app (like hanging), try running the Flow Pilot backend manually by opening up termux, running the ./l login script, then the ./g backend starting script. That should allow the Flow Pilot app to fire up. The Android app should be doing this automatically, but there is probably a step I'm missing here to make sure that happens (this is a WIP!).
 
