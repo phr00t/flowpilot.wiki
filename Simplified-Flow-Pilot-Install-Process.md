@@ -4,7 +4,7 @@
 
 2. Install this specific version of termux (v118): https://drive.google.com/file/d/1MPx2W95jsQqMRfqRnbKovzOR-PtOP_uC/view?usp=sharing
 
-3. Download this script to run in termux: https://drive.google.com/file/d/1Mzju1AqBPOPWoxdsTgMqlBTQ5wxUbSYM/view?usp=sharing<br>
+3. Download this script to run in termux in your home directory: https://drive.google.com/file/d/1Mzju1AqBPOPWoxdsTgMqlBTQ5wxUbSYM/view?usp=sharing<br>
 `chmod +x flowpilot-setup-env`<br>
 `./flowpilot-setup-env`
 
