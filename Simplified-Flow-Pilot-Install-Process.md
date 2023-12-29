@@ -60,4 +60,6 @@
 
 16. For customizing code for your car... well, I only know how to get it working for my Hyundai WITHOUT "Smart Cruise Control". You will likely want to fork your own repository and overwrite my Hyundai code (if you have a Hyundai) -- probably from a different Open Pilot fork. Also note that you will need to send debug data from your carcontroller.py like this: https://github.com/phr00t/flowpilot/blob/master/selfdrive/car/hyundai/carcontroller.py#L368 (look for the sLogger.Send call). You just need to send a string that starts with "0", and it can be as simple as "0All set!" (which gets drawn on the screen), but this at least lets the Android app know carcontroller.py is running (otherwise you will get a System Unresponsive error on the Android app). This is how I quickly detect crashes or other problems while driving. Also make sure "from common.logger import sLogger" is at the top.
 
+17. This sets up software, but you will need to actually hook it up to your car and have all the proper hardware. You can look at my [LG G8 guide which talks about that](https://github.com/phr00t/flowpilot/wiki/How-to-make-an-LG-G8-Flow-Pilot-Device).
+
 # Good luck! Hit me up on Discord if you have any questions! I frequent a bunch of Open Pilot Discords.
