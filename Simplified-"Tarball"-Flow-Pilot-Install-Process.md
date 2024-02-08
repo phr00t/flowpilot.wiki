@@ -47,7 +47,7 @@
 
 * The files should be placed in your /sdcard/flowpilot/ folder and the "camerainfo.big.txt" is the only one you really need to do (as the big model works better than the medium one). The file should have 5 lines, as described in the linked file above. You may need to grab your camera's intrinsics from another Android app, perhaps this one: https://github.com/vyi/android-camera-calibration (you want intrinsics for 1080p resolution).
 
-* You can likely guess your camera intrinsics pretty nicely too. Try this for your camerainfo.big.txt contents:<br>
+* You can likely guess your camera intrinsics pretty nicely too. Try this for your camerainfo.big.txt (which you will likely need to make) contents:<br>
 `1500`<br>
 `1500`<br>
 `960`<br>
