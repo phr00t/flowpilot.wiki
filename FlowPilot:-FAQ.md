@@ -6,7 +6,7 @@ It is an open-source software foundation for interfacing with hardware to provid
 
 First you need to make sure you have a device that can actually run Flow Pilot. Technically, the software may run on any Android device or Linux system. However, in practice, certain hardware is much easier to get running. I personally use an LG G8 phone and that is the only phone I can say for certain that works. OnePlus 7T is the closest "second" device I can recommend.
 
-Why those devices? They can be rooted, run Android 11+ (I recommend and run Android 13 with Lineage OS), have an ultra-wide camera and a SnapDragon 855 processor. SnapDragon 845s and slower might work, but 855+ is the sweet spot. Non-snapdragon devices have not been tested, and some models might not work at all that require "SNPE" acceleration (a snapdragon model running system).
+Why those devices? They can be rooted, run Android 11+ (I recommend and run Android 13 with Lineage OS), have an ultra-wide camera and a SnapDragon 855 processor. SnapDragon 845s and slower might work, but 855+ is the sweet spot. Non-snapdragon devices have not been tested, and some models might not work at all that require "SNPE" acceleration (a snapdragon model running system). Fortunately, the latest "thneed" models do appear to need "SNPE".
 
 Desktop, Linux devices are the least supported at this point, but it could theoretically work if you can get OpenCL acceleration working on it.
 
