@@ -16,7 +16,7 @@ Flow Pilot isn't just some app or APK that you download and install. You need to
 
 1) Use the [official flowpilot installation instructions](https://github.com/flowdriveai/flowpilot/wiki/Installation). This is more "compatible" out of the box, as it hasn't been fine turned for any car or purpose. It runs old models in a suboptimal way. Unfortunately, this method doesn't get updated and is more prone to errors due to changes in repositories. I do not recommend this method.
 
-2) Use my [tarball method](https://github.com/phr00t/flowpilot/wiki/Simplified-Flow-Pilot-Install-Process). This is what I use, and it runs the latest "thneed" models from Open Pilot and works with my latest Flow Pilot app that is more efficient, handles image processing better, and basically is a reliable daily driver system. The problem is, this fork is fine tuned for my LG G8 and specific Hyundai Kona EV. It will take some tweaking to get working for your phone and car to even work at all. I'm hoping more developers can help improve the compatibility of this system.
+2) Use my [tarball method](https://github.com/phr00t/flowpilot/wiki/Simplified-%22Tarball%22-Flow-Pilot-Install-Process). This is what I use, and it runs the latest "thneed" models from Open Pilot and works with my latest Flow Pilot app that is more efficient, handles image processing better, and basically is a reliable daily driver system. The problem is, this fork is fine tuned for my LG G8 and specific Hyundai Kona EV. It will take some tweaking to get working for your phone and car to even work at all. I'm hoping more developers can help improve the compatibility of this system.
 
 # What cars are compatible with Flow Pilot?
 
