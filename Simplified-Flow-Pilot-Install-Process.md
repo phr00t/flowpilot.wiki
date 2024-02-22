@@ -1,0 +1,1 @@
+Moved, see here: https://github.com/phr00t/flowpilot/wiki/Simplified-%22Tarball%22-Flow-Pilot-Install-Process
