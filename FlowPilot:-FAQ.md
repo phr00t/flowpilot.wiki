@@ -40,7 +40,7 @@ This guide is designed for an LG G8, but many of the steps are essential for mos
 
 # I want something easier to use and setup!
 
-Flow Pilot isn't for you, then. I'd head over to Comma AI's store or Mr.One's "clone" store to buy a more consumer-level device. A Comma AI "C3X" or its clone from Mr.One will get you a device that is more compatible with cars out-of-the-box and works with more versions of Open Pilot.
+Flow Pilot isn't for you, then. I'd head over to Comma AI's store or Mr.One's "clone" store to buy a more consumer-level device. A Comma AI "C3X" or its clones will get you a device that is more compatible with cars out-of-the-box and works with more versions of Open Pilot.
 
 Flow Pilot is made for tinkerers and developers who want to spend less money in exchange for skill.
 
