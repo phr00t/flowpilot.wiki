@@ -4,9 +4,9 @@ It is an open-source software foundation for interfacing with hardware to provid
 
 # What devices can run Flow Pilot?
 
-First you need to make sure you have a device that can actually run Flow Pilot. Technically, the software may run on any Android device or Linux system. However, in practice, certain hardware is much easier to get running. I personally use an LG G8 phone and that is the only phone I can say for certain that works. OnePlus 7T is the closest "second" device I can recommend.
+First you need to make sure you have a device that can actually run Flow Pilot. Technically, the software may run on any Android device or Linux system. However, in practice, certain hardware works much better while others don't at all. I personally use an LG G8 phone and that is the only phone I can say for certain that works very well. OnePlus 7T is the closest "second" device I can recommend, which has similar hardware.
 
-Why those devices? They can be rooted, run Android 11+ (I recommend and run Android 13 with Lineage OS), have an ultra-wide camera and a SnapDragon 855 processor. SnapDragon 845s and slower might work, but 855+ is the sweet spot. Non-snapdragon devices have not been tested, and some models might not work at all that require "SNPE" acceleration (a snapdragon model running system). Fortunately, the latest "thneed" models do appear to need "SNPE".
+Why those devices? They can be rooted, run Android 11+ (I recommend and run Android 13 with Lineage OS), have an ultra-wide camera and a SnapDragon 855 processor. SnapDragon 845s and slower might work, but 855 (or faster) is the sweet spot. Non-snapdragon devices have not been tested, and some models might not work at all that require "SNPE" acceleration (a snapdragon model running system). Fortunately, the latest "thneed" models do appear to need "SNPE".
 
 Desktop, Linux devices are the least supported at this point, but it could theoretically work if you can get OpenCL acceleration working on it.
 
@@ -14,9 +14,9 @@ Desktop, Linux devices are the least supported at this point, but it could theor
 
 Flow Pilot isn't just some app or APK that you download and install. You need to follow installation instructions strictly, as the app needs a specific "termux" background environment running. There are also 2 current installation methods with pros and cons:
 
-1) Use the [official flowpilot installation instructions](https://github.com/flowdriveai/flowpilot/wiki/Installation). This is more "compatible" out of the box, as it hasn't been fine turned for any car or purpose. It runs very old models in a suboptimal way. Unfortunately, this method doesn't get updated and is more prone to errors due to changes in repositories. You will have to at least bypass a login screen which points to a broken server. I do not recommend this method, which grows more outdated and dysfunctional as time passes.
+1) Use the [official flowpilot installation instructions](https://github.com/flowdriveai/flowpilot/wiki/Installation). This is more "compatible" out of the box, as it hasn't been fine tuned for any car or purpose. It runs very old models in a suboptimal way. Unfortunately, this fork (and method) has been abandoned and is prone to errors due to changes in repositories during installation. You will have to at least bypass a login screen which points to a broken server. I do not recommend this method, but you may be able to get something working easier, that will likely be better than stock lane assist, than option 2.
 
-2) Use my [tarball method](https://github.com/phr00t/flowpilot/wiki/Simplified-%22Tarball%22-Flow-Pilot-Install-Process). This is what I use, and it runs the latest "thneed" models from Open Pilot and works with my latest Flow Pilot app that is more efficient, handles image processing better, and basically is a reliable daily driver system. The problem is, this fork is fine tuned for my LG G8 and specific Hyundai Kona EV. It will take some tweaking to get working for your phone and car to even work at all. I'm hoping more developers can help improve the compatibility of this system.
+2) Use my [tarball method](https://github.com/phr00t/flowpilot/wiki/Simplified-%22Tarball%22-Flow-Pilot-Install-Process). This is what I use, and it runs the latest "thneed" models from Open Pilot and works with my latest Flow Pilot app that is more efficient, handles image processing better, and basically is a reliable daily driver system. The problem is, this fork is fine tuned for an LG G8 and the Hyundai code modified for my non-SCC Hyundai Kona EV. I have gotten this method to install on a OnePlus 7T, but camera tweaks are required at least. Other cars will likely need some work for compatibility. I'm hoping more developers can help improve the compatibility of this system.
 
 # What cars are compatible with Flow Pilot?
 
@@ -38,9 +38,9 @@ Yes! See here: https://github.com/phr00t/flowpilot/wiki/How-to-make-an-LG-G8-Flo
 
 This guide is designed for an LG G8, but many of the steps are essential for most phones (like setting up the software and hardware modifications for safety and reliability).
 
-# I want something easier to use and setup!
+# I want the latest models and it working out of the box!
 
-Flow Pilot isn't for you, then. I'd head over to Comma AI's store or Mr.One's "clone" store to buy a more consumer-level device. A Comma AI "C3X" or its clones will get you a device that is more compatible with cars out-of-the-box and works with more versions of Open Pilot.
+Flow Pilot isn't for you, then. I'd head over to Comma AI's store or Mr.One's "clone" store to buy a more consumer-level device. A Comma AI "C3X" or its clones will get you a device that is more compatible with cars out-of-the-box and works with more versions of Open Pilot. The Comma.AI community is much larger too, so I'd say most people would be better served there.
 
 Flow Pilot is made for tinkerers and developers who want to spend less money in exchange for skill.
 
