@@ -1,6 +1,6 @@
 # How to make an LG G8 Flow Pilot Device
 
-1. Get an LG G8. It doesn't have to be pretty. Mine had a cracked screen. Ideally you find one with a cracked back for cheap, as you'll be removing the back anyway.
+1. Get an LG G8. It doesn't have to be pretty. Mine had a cracked screen. Ideally you find one with a cracked back for cheap, as you'll be removing the back anyway. I recommend the **Verizon** version (what I used successfully to root). **DO NOT GET THE AT&T VERSION** which is apparently harder to root.
 
 1. Unlock and root the LG G8: https://forum.xda-developers.com/t/guide-lg-g8-g8x-v50-bootloader-unlock-and-magisk-root-using-firehose.4221793/ It is long, but if you follow the instructions carefully, you will only need to do this once. You might be able to root easier by installing the Magisk APK via Lineage's Recovery mode (which I think you can just select it as an "apply update" via sideloading).
 
