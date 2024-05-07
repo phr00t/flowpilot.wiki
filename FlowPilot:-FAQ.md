@@ -4,9 +4,9 @@ It is an open-source software foundation for interfacing with hardware to provid
 
 # What devices can run Flow Pilot?
 
-First you need to make sure you have a device that can actually run Flow Pilot. Technically, the software may run on any Android device or Linux system. However, in practice, certain hardware works much better while others don't at all. I personally use an LG G8 phone and that is the only phone I can say for certain that works very well. OnePlus 7T is the closest "second" device I can recommend, which has similar hardware. **Make sure to get a variant that can be rooted (for example, apparently AT&T LG G8's are hard to root).**
+First you need to make sure you have a device that can actually run Flow Pilot. Technically, the software may run on any Android device or Linux system. However, in practice, certain hardware works much better while others don't at all. I personally use an LG G8 phone and I have seen it running on an Xiaomi Poco F3. OnePlus 7T may also work. **Make sure to get a variant that can be rooted (for example, apparently AT&T LG G8's are hard to root).**
 
-Why those devices? They can be rooted, run Android 11+ (I recommend and run Android 13 with Lineage OS), have an ultra-wide camera and a SnapDragon 855 processor. SnapDragon 845s and slower might work, but 855 (or faster) is the sweet spot. Non-snapdragon devices have not been tested, and some models might not work at all that require "SNPE" acceleration (a snapdragon model running system). Fortunately, the latest "thneed" models do appear to need "SNPE".
+Why those devices? They can be rooted, run Android 11+ (I recommend and run Android 13 with Lineage OS), have an ultra-wide camera and a SnapDragon 855 (or faster) processor. Non-snapdragon devices have not been tested, and some models might not work at all that require "SNPE" acceleration (a snapdragon model running system). Fortunately, the latest "thneed" models do appear to need "SNPE".
 
 Desktop, Linux devices are the least supported at this point, but it could theoretically work if you can get OpenCL acceleration working on it.
 
