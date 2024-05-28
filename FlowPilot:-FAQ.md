@@ -44,7 +44,7 @@ Flow Pilot isn't for you, then. I'd head over to Comma AI's store or Mr.One's "c
 
 Flow Pilot is made for tinkerers and developers who want to spend less money in exchange for skill.
 
-# Can I use an external USB camera with and Android device running FlowPilot?
+# Can I use an external USB camera with an Android device running FlowPilot?
 
 ... maybe? I see this asked from time to time and I haven't seen it working nor has my fork been designed with USB external cameras in mind. However, it might be possible if you hook up a USB camera and it just gets added as another "Camera ID" and can be interfaced with just like an internal camera. You will likely have to do some debugging, troubleshooting and perhaps development of your own. If you make any progress here or find out any more information, please share! Ideally, I recommend you have a phone with a good camera and modified to handle heat (e.g. battery removed), so you can just mount the whole thing on your windshield (where the display is also easy to see).
 
