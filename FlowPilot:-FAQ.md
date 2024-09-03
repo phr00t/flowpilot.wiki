@@ -1,6 +1,6 @@
 # What is Flow Pilot?
 
-It is an open-source software foundation for interfacing with hardware to provide level-2 "self driving" capabilities for cars. It is based on Open Pilot made by Comma AI.
+It is an open-source software foundation for interfacing with hardware to provide level-2 "self driving" capabilities for cars. It is based on Open Pilot made by Comma AI. Flow Pilot is not a good place to start for those interested in self-driving equipment for their car, as it doesn't provide any consumer-friendly hardware or software. This is more a repository for those to tinker with atypical Open-Pilot-like hardware setups.
 
 # What devices can run Flow Pilot?
 
