@@ -26,7 +26,7 @@ Your car needs lane assist features for Flow Pilot to work at all. I've heard VW
 
 ![image](https://github.com/phr00t/flowpilot/assets/5983470/5ee6cce7-ad45-43ff-944d-84a393d38cf2)
 
-You can see here, a phone configured with Flow Pilot is just 1 piece of the puzzle. The most important other part you will need is a "panda" device. You can get "panda" devices from Comma AI or from Mr.One's store. I recommend Mr.One's "mini-all-in-one black panda", as it includes the "harness box" and "black panda" part you'd otherwise be spending a ton for straight from Comma AI. It is what I use!
+You can see here, a phone configured with Flow Pilot is just 1 piece of the puzzle. The most important other part you will need is a "panda" device. You can get "panda" devices from [Comma AI, Mr.One's store or other places](https://www.google.com/search?q=buy+openpilot+black+panda). I recommend Mr.One's "mini-all-in-one black panda", as it includes the "harness box" and "black panda" part you'd otherwise be spending a ton for straight from Comma AI. It is what I use!
 
 Flow Pilot Phone -> USB C "OTG" Adapter (get one that splits power and OTG data) -> Black Panda (mini-all-in-one) -> Car-specific Comma AI harness connector -> Lane Assist Camera Port (rear view camera)
 
@@ -40,9 +40,9 @@ This guide is designed for an LG G8, but many of the steps are essential for mos
 
 # I want the latest models and it working out of the box!
 
-Flow Pilot isn't for you, then. I'd head over to Comma AI's store or Mr.One's "clone" store to buy a more consumer-level device. A Comma AI "C3X" or its clones will get you a device that is more compatible with cars out-of-the-box and works with more versions of Open Pilot. The Comma.AI community is much larger too, so I'd say most people would be better served there.
+Flow Pilot isn't for you, then. I'd head over to [Comma AI's store](https://www.comma.ai/shop) or Mr.One's "clone" store to buy a more consumer-level device. A Comma AI "C3X" or its clones will get you a device that is more compatible with cars out-of-the-box and works with more versions of Open Pilot. The Comma.AI community is much larger too, so I'd say most people would be better served there.
 
-Flow Pilot is made for tinkerers and developers who want to spend less money in exchange for skill.
+Flow Pilot is made for tinkerers and developers who want to spend less money in exchange for skill (and frankly, time).
 
 # Can I use an external USB camera with an Android device running FlowPilot?
 
