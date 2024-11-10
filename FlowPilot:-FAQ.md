@@ -1,6 +1,6 @@
 # What is Flow Pilot?
 
-It is an open-source software foundation for interfacing with hardware to provide level-2 "self driving" capabilities for cars. It is based on Open Pilot made by Comma AI. Flow Pilot is not a good place to start for those interested in self-driving equipment for their car, as it doesn't provide any consumer-friendly hardware or software. This is more a repository for those to tinker with atypical Open-Pilot-like hardware setups.
+It is an open-source software foundation for interfacing with hardware to provide level-2 "self driving" capabilities for cars. It is based on Open Pilot made by Comma AI. The main difference is, flowpilot is designed to work with general Android phones instead of specific Comma AI hardware. Flowpilot development has come in waves and there are a few different ways to "getting into it". It isn't very "consumer friendly" yet, but great progress is being made towards that.
 
 # What devices can run Flow Pilot?
 
@@ -14,11 +14,13 @@ Desktop, Linux devices are the least supported at this point, but it could theor
 
 # OK, I have a device that can work with Flow Pilot, HOW DO I GET IT?
 
-Flow Pilot isn't just some app or APK that you download and install. You need to follow installation instructions strictly, as the app needs a specific "termux" background environment running. There are also 2 current installation methods with pros and cons:
+As I said earlier, flow pilot development has come in waves, so there are a few different ways of installing it:
 
-1) Use my [tarball method](https://github.com/phr00t/flowpilot/wiki/Simplified-%22Tarball%22-Flow-Pilot-Install-Process). This is what I use, and it runs the latest "thneed" models from Open Pilot and works with my latest Flow Pilot app that is more efficient, handles image processing better, and basically is a reliable daily driver system. This fork was originally fine tuned for my LG G8 and 2019 Kona EV. However, improvements in compatibility have been made and VW with a Poco F3 phone has been shown working (which means getting even more phones and cars working is likely). You will likely have to do some tweaking yourself to get your phone and car working (ideally you have a known working phone from the list above). My "master" branch is the more compatible one, while I have forked "phr00tkona" for myself.
+1) Use the standalone APK that is trying to bring everything you need into one simple package: https://github.com/jagheterfredrik/flowpilot This is definitely the future of flow pilot and we are all grateful for jagheterfredrik to make such great progress here. This is still very new and lots of kinks are still being worked out, but I'd say it should be where most people go to try and get flow pilot working (and help jagheterfredrik test and develop). APKs can be downloaded under "Releases".
 
-2) Use the [official flowpilot installation instructions](https://github.com/flowdriveai/flowpilot/wiki/Installation). This might be more "compatible" out of the box, as it hasn't been fine tuned for any car or purpose. It runs very old models in a suboptimal way. Unfortunately, this fork (and method) has been abandoned and is prone to errors due to changes in repositories during installation. You will have to at least [bypass a login screen](https://github.com/flowdriveai/flowpilot/issues/74) which points to a broken server. I do not recommend this method, but you may be able to get something working, that will likely be better than stock lane assist.
+2) Use my [tarball method](https://github.com/phr00t/flowpilot/wiki/Simplified-%22Tarball%22-Flow-Pilot-Install-Process). This is what I use, and this is how I packaged it up to be distributed. This method is fine-tuned for the LG G8 and my Kona 19 EV (without smart cruise control). However, it can be modified to work with other vehicles with some Python development knowledge. I'd consider this the most tested and "mature" flow pilot system, but niche for my setup, and far messier than method #1.
+
+2) Use the [old flowpilot installation instructions](https://github.com/flowdriveai/flowpilot/wiki/Installation). This is the repo where it all started, so it is possible to work from here. However, it is generally abandoned, runs old models in a suboptimal way, and even more messy of an installation than both methods above. You will have to at least [bypass a login screen](https://github.com/flowdriveai/flowpilot/issues/74) which points to a broken server. I do not recommend this method, but you may be able to get something working, that will likely be better than stock lane assist.
 
 # What cars are compatible with Flow Pilot?
 
@@ -52,6 +54,6 @@ Flow Pilot is made for tinkerers and developers who want to spend less money in 
 
 # I want to help develop Flow Pilot!
 
-Great! I recommend forking my repository. My repository works with the latest "thneed" models from Comma AI and has a newer image processing system for controlling exposure, among many other things. You could work on moving this into the official flowpilot repository, or you can start with that stuff already working on this fork. This fork needs compatibility work though, as I only had my car and phone to test with.
+Great! I previously recommended starting with my fork, but now I'd recommend working with jagheterfredrik and the APK method. Please join our Discord @ https://discord.com/invite/APJaQR9nhz and show your interest!
 
 You will need to know Python for starters.
