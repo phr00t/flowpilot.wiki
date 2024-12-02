@@ -26,7 +26,13 @@ As I said earlier, flow pilot development has come in waves, so there are a few 
 
 # What cars are compatible with Flow Pilot?
 
-Your car needs lane assist features for Flow Pilot to work at all. I've heard VW cars can work without lane assist features... it may be more useful to ask around the Open Pilot community for their supported car list. Basically, you need one of those camera harnesses up near your rear view mirror, where the lane assist camera is. There is a plug that you will need to hook into. Also, for full support, you need "smart" or "dynamic" cruise control. It is possible to run Flow Pilot without "smart" cruise control: I do it myself! However, Open Pilot was originally designed to only work with "smart" cruise control.
+Check here first:
+
+https://github.com/commaai/openpilot/blob/master/docs/CARS.md
+
+If it isn't on that list, then the chances of your car working with flowpilot are slim to nil. Cars supported above may not work on flowpilot "out of the box" (few probably do), but they could be ported.
+
+Your car needs lane assist features for Flow Pilot to work at all. I've heard VW cars can work without lane assist features. Basically, you need one of those camera harnesses up near your rear view mirror, where the lane assist camera is. There is a plug that you will need to hook into. Also, for full support, you need "smart" or "dynamic" cruise control. It is possible to run Flow Pilot without "smart" cruise control: I do it myself! However, Open Pilot was originally designed to only work with "smart" cruise control.
 
 # What kind of additional hardware do I need for Flow Pilot?
 
