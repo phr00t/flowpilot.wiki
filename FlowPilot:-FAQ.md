@@ -36,7 +36,7 @@ Your car needs lane assist features for Flow Pilot to work at all. I've heard VW
 
 # What kind of additional hardware do I need for Flow Pilot?
 
-![image](https://github.com/phr00t/flowpilot/assets/5983470/5ee6cce7-ad45-43ff-944d-84a393d38cf2)
+![image](https://github.com/user-attachments/assets/880fd7ff-9e00-4243-9b7f-a29945be4d06)
 
 You can see here, a phone configured with Flow Pilot is just 1 piece of the puzzle. The most important other part you will need is a "panda" device. You can get "panda" devices from [Comma AI, Mr.One's store or other places](https://www.google.com/search?q=buy+openpilot+black+panda). I recommend Mr.One's "mini-all-in-one black panda", as it includes the "harness box" and "black panda" part you'd otherwise be spending a ton for straight from Comma AI. It is what I use!
 
