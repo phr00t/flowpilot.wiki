@@ -44,6 +44,8 @@ Flow Pilot Phone -> USB C "OTG" Adapter (get one that splits power and OTG data)
 
 You probably won't need the RJ-45 and Comma Power thing, as that is one way to provide power for your Flow Pilot device. However, the mini-all-in-one Panda can provide power from the Lane Assist Camera Port. You can also try just using the phone battery, but that runs out and can be a safety hazard in hot car dash situations.
 
+How do you know if you need a red or black panda? The "red" panda is the newer one that can talk to "CAN-FD" cars. The "black" panda is an older design but works just fine if your car doesn't need "CAN-FD" support. You'll have to do some digging and research on whether your car is a "CAN-FD" model or not (check Comma's compatibility page, Discord etc.).
+
 # Do you have a more detailed guide for setting up a phone?
 
 Yes! See here: https://github.com/phr00t/flowpilot/wiki/How-to-make-an-LG-G8-Flow-Pilot-Device
